@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Codeforces Wrapped</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='8' y='40' width='22' height='52' rx='6' fill='%23FFD84A'/><rect x='39' y='12' width='22' height='80' rx='6' fill='%236B3BFF'/><rect x='70' y='28' width='22' height='64' rx='6' fill='%23FF5A3C'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="backdrop"><i></i><i></i><i></i></div>
+
+  <!-- landing -->
+  <main id="landing" class="screen show">
+    <div class="land-shapes" aria-hidden="true"></div>
+    <div class="land-inner">
+      <div class="kicker">your year in competitive programming</div>
+      <h1 class="land-title">
+        <span class="lt lt1">Codeforces</span>
+        <span class="lt lt2">Wrapped</span>
+        <span class="lt lt3" id="land-year">2026</span>
+      </h1>
+      <form id="form" autocomplete="off">
+        <div class="field">
+          <input id="handle" name="handle" placeholder="handle or profile link" spellcheck="false" autocapitalize="off" required />
+          <select id="year" name="year" aria-label="Year"></select>
+        </div>
+        <button type="submit" class="go">Unwrap <span aria-hidden="true">→</span></button>
+        <div id="err" class="err" role="alert"></div>
+      </form>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="land-marquee"></div></div>
+  </main>
+
+  <!-- loading -->
+  <section id="loading" class="screen" aria-live="polite">
+    <div class="load-blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="load-inner">
+      <div class="load-test mono">Running on test <b id="load-n">1</b></div>
+      <div class="load-msg" id="load-msg">Fetching your submissions…</div>
+    </div>
+  </section>
+
+  <!-- story -->
+  <section id="story" class="screen">
+    <button class="nav-arrow prev" id="prev" aria-label="Previous">‹</button>
+    <div class="frame" id="frame">
+      <div class="bars" id="bars"></div>
+      <div class="topbar">
+        <div class="brand mono">CF WRAPPED <span id="brand-year"></span></div>
+        <div class="tools">
+          <button id="pause" class="icon" aria-label="Pause">❚❚</button>
+          <button id="close" class="icon" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <div class="slide" id="slide"></div>
+      <div class="grain" aria-hidden="true"></div>
+    </div>
+    <button class="nav-arrow next" id="next" aria-label="Next">›</button>
+    <div class="hints mono">← → navigate · space pause · esc exit</div>
+  </section>
+
+  <script src="/stats.js"></script>
+  <script src="/cf.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
